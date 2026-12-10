@@ -179,5 +179,17 @@
     "cubo": "ambiguo",
     "primera_deteccion_utc": "2026-11-26T01:33:47.417602+00:00",
     "revisado": false
+  },
+  {
+    "docn": "007963017",
+    "titulo": "BOA 10/12/26 - ORDEN ECU/1741/2026, de 23 de noviembre, por la que se aprueba y hace pública la parte autonómica del temario \"B\" que ha de regir en los procesos selectivos de acceso al Cuerpo de Inspectores de Educación en la Administración de la Comunidad Autónoma de Aragón.",
+    "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VERDOC&BASE=BOLE&SEC=BUSQUEDA_AVANZADA&DOCN=007963017",
+    "fecha_boa": "2026-12-10",
+    "reglas_disparadas": [
+      "R3"
+    ],
+    "cubo": "ambiguo",
+    "primera_deteccion_utc": "2026-12-10T23:44:34.483794+00:00",
+    "revisado": false
   }
 ]
